@@ -18,3 +18,5 @@
 | 2023 | Tony Blishen | The Way to Inner Peace | 选译本 | 待写 |
 | 2023 | 约翰・R・威廉姆斯（John R. Williams）和克里斯托夫・哈布斯迈尔（Christoph Harbsmeier） | 庄子内篇注释本 | 选译本 | 待写 |
 | 2025 | Chris Fraser | 庄子全译 | 全译本 | [《庄子全译》Chris Fraser Excel](%E3%80%8A%E5%BA%84%E5%AD%90%E5%85%A8%E8%AF%91%E3%80%8BChris%20Fraser%EF%BC%8D%E8%AF%BB%E8%80%85%E8%AF%84%E8%AE%BA.xlsx) |
+
+[《庄子》Goodreads 作品级共用评论池](%E3%80%8A%E5%BA%84%E5%AD%90%E3%80%8BGoodreads%E4%BD%9C%E5%93%81%E7%BA%A7%E5%85%B1%E7%94%A8%E8%AF%84%E8%AE%BA%E6%B1%A0.xlsx)。与译本表合并统计时按评论 ID 去重。
