@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | 2000 | Gerald Schoenewolf （施耐沃夫） | The Way | 选译本 | 待写 |
 | 2001 | Philip J. Ivanhoe | Readings in Classical Chinese Philosophy | 部分编译 | 待写 |
-| 2006 | Nina Correa | Being Boundless | 全译本 | 待写 |
+| 2006 | Nina Correa | Being Boundless | 全译本 | 跳过（Amazon 和 Goodreads 均无已核实的评论入口） |
 | 2006 | Hyun Hochsmann 与杨国荣 | Zhuangzi（表注：德文译本） | 全译本 | [《庄子》Hyun Hochsmann 与杨国荣 Excel](%E3%80%8A%E5%BA%84%E5%AD%90%E3%80%8BHyun%20Hochsmann%20%E4%B8%8E%E6%9D%A8%E5%9B%BD%E8%8D%A3%EF%BC%8D%E8%AF%BB%E8%80%85%E8%AF%84%E8%AE%BA.xlsx) |
 | 2007 | 胡聪(Chung Wu) | 道家学说中的庄子智慧 | 全译本 | 待写 |
 | 2010 | Solala Towler | 庄子内篇 | 选译本 | 待写 |
