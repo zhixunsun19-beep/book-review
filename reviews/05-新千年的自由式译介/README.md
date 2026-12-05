@@ -9,7 +9,7 @@
 | 2006 | Nina Correa | Being Boundless | 全译本 | 跳过（Amazon 和 Goodreads 均无已核实的评论入口） |
 | 2006 | Hyun Hochsmann 与杨国荣 | Zhuangzi（表注：德文译本） | 全译本 | [《庄子》Hyun Hochsmann 与杨国荣 Excel](%E3%80%8A%E5%BA%84%E5%AD%90%E3%80%8BHyun%20Hochsmann%20%E4%B8%8E%E6%9D%A8%E5%9B%BD%E8%8D%A3%EF%BC%8D%E8%AF%BB%E8%80%85%E8%AF%84%E8%AE%BA.xlsx) |
 | 2007 | 胡聪(Chung Wu) | 道家学说中的庄子智慧 | 全译本 | [《道家学说中的庄子智慧》Chung Wu（胡聪） Excel](%E3%80%8A%E9%81%93%E5%AE%B6%E5%AD%A6%E8%AF%B4%E4%B8%AD%E7%9A%84%E5%BA%84%E5%AD%90%E6%99%BA%E6%85%A7%E3%80%8BChung%20Wu%EF%BC%88%E8%83%A1%E8%81%AA%EF%BC%89%EF%BC%8D%E8%AF%BB%E8%80%85%E8%AF%84%E8%AE%BA.xlsx) |
-| 2010 | Solala Towler | 庄子内篇 | 选译本 | [《庄子内篇》Solala Towler Excel](%E3%80%8A%E5%BA%84%E5%AD%90%E5%86%85%E7%AF%87%E3%80%8BSolala%20Towler%EF%BC%8D%E8%AF%BB%E8%80%85%E8%AF%84%E8%AE%BA.xlsx)（精装 1780280203 受评版次待核；2 条移入待核评论） |
+| 2010 | Solala Towler | 庄子内篇 | 选译本 | [《庄子内篇》Solala Towler Excel](%E3%80%8A%E5%BA%84%E5%AD%90%E5%86%85%E7%AF%87%E3%80%8BSolala%20Towler%EF%BC%8D%E8%AF%BB%E8%80%85%E8%AF%84%E8%AE%BA.xlsx)（精装 1780280203 的 Amazon 4 条评论已按 WorldCat 目录归入 Towler 译文，版次 1999／2011 并存） |
 | 2011 | Livia Kohn 孔维丽 | The Tao of Perfect Happiness | 选译本 | [《至乐之道》Livia Kohn Excel](%E3%80%8A%E8%87%B3%E4%B9%90%E4%B9%8B%E9%81%93%E3%80%8BLivia%20Kohn%EF%BC%8D%E8%AF%BB%E8%80%85%E8%AF%84%E8%AE%BA.xlsx) |
 | 2018 | 赵彦春 | 庄子英译 | 全译本 | [《庄子英译》赵彦春 Excel](%E3%80%8A%E5%BA%84%E5%AD%90%E8%8B%B1%E8%AF%91%E3%80%8B%E8%B5%B5%E5%BD%A6%E6%98%A5%EF%BC%8D%E8%AF%BB%E8%80%85%E8%AF%84%E8%AE%BA.xlsx) |
 | 2019 | Bryan Bruya、蔡志忠 | The Way of Nature | 选译本 | [《自然之道》Brian Bruya（译）、蔡志忠（绘） Excel](%E3%80%8A%E8%87%AA%E7%84%B6%E4%B9%8B%E9%81%93%E3%80%8BBrian%20Bruya%EF%BC%88%E8%AF%91%EF%BC%89%E3%80%81%E8%94%A1%E5%BF%97%E5%BF%A0%EF%BC%88%E7%BB%98%EF%BC%89%EF%BC%8D%E8%AF%BB%E8%80%85%E8%AF%84%E8%AE%BA.xlsx) |
